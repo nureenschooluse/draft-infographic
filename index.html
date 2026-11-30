@@ -1,0 +1,329 @@
+<!-- ... existing code ... -->
+    /* Spinning dial wheel for non-box visual storytelling */
+    @keyframes wheelSpinSlow {
+      0% {
+        transform: rotate(0deg);
+      }
+      100% {
+        transform: rotate(360deg);
+      }
+    }
+
+    .wheel-spin-slow {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: wheelSpinSlow 24s linear infinite;
+    }
+
+    /* Elastic jelly-wobble for quirky zine/poster stamps */
+    @keyframes jellyWobble {
+      0%, 100% {
+        transform: scale(1, 1) rotate(-2deg);
+      }
+      25% {
+        transform: scale(1.07, 0.93) rotate(2deg);
+      }
+      50% {
+        transform: scale(0.96, 1.04) rotate(-1deg);
+      }
+      75% {
+        transform: scale(1.03, 0.97) rotate(2.5deg);
+      }
+    }
+
+    .jelly-wobble {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: jellyWobble 2.4s ease-in-out infinite;
+    }
+
+    /* Non-cliché Scoop vs. Slop pulse wave */
+    @keyframes radarSweep {
+      0%, 100% {
+        transform: translateX(0%) scaleY(1);
+      }
+      50% {
+        transform: translateX(18px) scaleY(1.25);
+      }
+    }
+
+    .radar-sweep {
+      animation: radarSweep 3.2s ease-in-out infinite;
+    }
+
+    /* Orbiting constellation around the central emblem */
+    @keyframes orbitDrift {
+      0% {
+        transform: rotate(0deg) translateX(10px) rotate(0deg);
+      }
+      50% {
+        transform: rotate(180deg) translateX(12px) rotate(-180deg);
+      }
+      100% {
+        transform: rotate(360deg) translateX(10px) rotate(-360deg);
+      }
+    }
+
+    .orbit-drift {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: orbitDrift 9s linear infinite;
+    }
+
+    /* Counter-rotating kaleidoscope ring for out-of-the-box visual energy */
+    @keyframes counterSpin {
+      0% {
+        transform: rotate(360deg);
+      }
+      100% {
+        transform: rotate(0deg);
+      }
+    }
+
+    .counter-spin {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: counterSpin 18s linear infinite;
+    }
+
+    /* Scroll-linked & Intersection Reveal */
+<!-- ... existing code ... -->
+          <span class="sticker-wiggle ambient-anim inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#ffedd5] border-2 border-[#11161d] text-xs font-mono-tech font-bold text-[#c2410c]">
+            ★ TRUTH SQUAD MODE
+          </span>
+          <span class="jelly-wobble ambient-anim inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#e0e7ff] border-2 border-[#11161d] text-xs font-mono-tech font-bold text-[#3730a3] -rotate-2">
+            ⚡ NO GAVEL-BASHING ALLOWED
+          </span>
+        </div>
+
+        <div class="flex items-center gap-2 text-xs font-mono-tech text-[var(--ink-muted)]">
+<!-- ... existing code ... -->
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#e0f2fe] border border-[#0d47a1] font-mono-tech text-xs sm:text-sm uppercase tracking-[0.14em] text-[#0d47a1] font-bold">
+            <span class="kid-hop ambient-anim inline-block">🔎</span>
+            <span>News Fairness &amp; Truth Team Adventure</span>
+          </div>
+
+          <h1 class="font-editorial text-3xl sm:text-5xl lg:text-[3.35rem] font-extrabold leading-[1.08] tracking-tight text-[#11161d]">
+            The Malaysian Media Council:
+            <span class="block mt-1 text-[#163a5f]">
+              A Structural Step Toward Media Self-Regulation &amp; Public Trust
+            </span>
+          </h1>
+
+          <p class="max-w-2xl mx-auto text-sm sm:text-base lg:text-[17px] leading-relaxed text-[var(--ink-secondary)]">
+            An interactive visual dissection of <strong class="text-[#11161d]">Act 868 (Malaysian Media Council Act)</strong>—turning dry statutory clauses into a playful zine-meets-broadsheet tour of how newsrooms, reporters, and everyday readers keep stories honest without losing their spark.
+          </p>
+
+          <!-- Tilted Zine Caption Strip (No box, just bold tilted typographic tape!) -->
+          <div class="pt-1 flex flex-wrap items-center justify-center gap-3 font-mono-tech text-xs">
+            <span class="px-3 py-1 bg-[#f4c44e] text-[#11161d] border border-[#11161d] -rotate-2 font-bold">
+              PLOT TWIST: REPORTERS + READERS SHARE THE WHEEL
+            </span>
+            <span class="px-3 py-1 bg-[#fef3c7] text-[#11161d] border border-[#11161d] rotate-2 font-semibold">
+              30-DAY COOL-OFF &amp; FIX-IT WINDOW
+            </span>
+          </div>
+        </div>
+
+        <!-- Right Illustrative Emblem: Judicial Gavel & Balance -->
+<!-- ... existing code ... -->
+          <div class="flex items-center justify-between flex-wrap gap-2">
+            <span class="font-mono-tech text-xs uppercase tracking-widest text-[#11161d] font-bold">
+              〰️ FLOWING STATUTORY RIBBON (NO BOXES!)
+            </span>
+            <span class="jelly-wobble ambient-anim font-mono-tech text-xs px-2.5 py-0.5 rounded-full bg-[#fef08a] border border-[#11161d] text-[#11161d] font-bold">
+              AUTO-CYCLING • ZINE VIBE
+            </span>
+          </div>
+
+          <div class="relative py-3">
+            <!-- Flowing Wavy SVG Ribbon connecting all 4 statutory highlights -->
+            <svg viewBox="0 0 1000 170" class="w-full h-auto overflow-visible" aria-label="Flowing statutory ribbon for Act 868">
+              <defs>
+                <linearGradient id="ribbonFlowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#f4c44e" />
+                  <stop offset="35%" stop-color="#38bdf8" />
+                  <stop offset="70%" stop-color="#fb7185" />
+                  <stop offset="100%" stop-color="#34d399" />
+                </linearGradient>
+              </defs>
+              <!-- Outer ink contour -->
+              <path
+                d="M 20,95 C 160,15 260,155 410,80 C 550,10 660,155 810,75 C 890,32 945,55 980,82"
+                fill="none"
+                stroke="#11161d"
+                stroke-width="28"
+                stroke-linecap="round"
+              />
+              <!-- Inner vibrant ribbon -->
+              <path
+                d="M 20,95 C 160,15 260,155 410,80 C 550,10 660,155 810,75 C 890,32 945,55 980,82"
+                fill="none"
+                stroke="url(#ribbonFlowGrad)"
+                stroke-width="20"
+                stroke-linecap="round"
+              />
+              <!-- Dashed motion ticks -->
+              <path
+                d="M 20,95 C 160,15 260,155 410,80 C 550,10 660,155 810,75 C 890,32 945,55 980,82"
+                fill="none"
+                stroke="#11161d"
+                stroke-width="2.5"
+                stroke-dasharray="7 13"
+                stroke-linecap="round"
+                class="flow-dash"
+              />
+            </svg>
+
+            <!-- Four Floating Circular / Pill Nodes along the Ribbon -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 -mt-6 sm:-mt-10 relative z-10">
+              <button
+                type="button"
+                data-metric-btn="0"
+                class="metric-node text-center p-4 rounded-full border-2 border-[#11161d] bg-white transition-all cursor-pointer"
+              >
+                <div class="font-mono-tech text-[10px] uppercase tracking-widest text-[var(--ink-muted)]">Gazette Tag</div>
+                <div class="font-editorial text-2xl sm:text-3xl font-extrabold text-[#0d47a1] mt-0.5">868</div>
+                <div class="text-xs font-semibold text-[#11161d]">Media Council Act</div>
+              </button>
+
+              <button
+                type="button"
+                data-metric-btn="1"
+                class="metric-node text-center p-4 rounded-full border-2 border-[#11161d] bg-white transition-all cursor-pointer"
+              >
+                <div class="font-mono-tech text-[10px] uppercase tracking-widest text-[var(--ink-muted)]">Cool-Off Clock</div>
+                <div class="font-editorial text-2xl sm:text-3xl font-extrabold text-[#b45309] mt-0.5">30d</div>
+                <div class="text-xs font-semibold text-[#11161d]">Talk-It-Out Cap</div>
+              </button>
+
+              <button
+                type="button"
+                data-metric-btn="2"
+                class="metric-node text-center p-4 rounded-full border-2 border-[#11161d] bg-white transition-all cursor-pointer"
+              >
+                <div class="font-mono-tech text-[10px] uppercase tracking-widest text-[var(--ink-muted)]">Work Squads</div>
+                <div class="font-editorial text-2xl sm:text-3xl font-extrabold text-[#15803d] mt-0.5">4</div>
+                <div class="text-xs font-semibold text-[#11161d]">Standing Panels</div>
+              </button>
+
+              <button
+                type="button"
+                data-metric-btn="3"
+                class="metric-node text-center p-4 rounded-full border-2 border-[#11161d] bg-white transition-all cursor-pointer"
+              >
+                <div class="font-mono-tech text-[10px] uppercase tracking-widest text-[var(--ink-muted)]">Table Seats</div>
+                <div class="font-editorial text-2xl sm:text-3xl font-extrabold text-[#be123c] mt-0.5">3</div>
+                <div class="text-xs font-semibold text-[#11161d]">Shared Pillars</div>
+              </button>
+            </div>
+          </div>
+
+          <!-- Non-Box Floating Speech Bubble Readout + Scoop vs. Slop Signal Strip -->
+          <div id="metric-spotlight-banner" class="mt-4 relative rounded-[28px] bg-[#fffbeb] border-2 border-[#11161d] px-4 py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 shadow-[4px_4px_0px_#11161d]">
+            <div class="flex items-start sm:items-center gap-3">
+              <span id="metric-spotlight-emoji" class="text-2xl kid-hop ambient-anim shrink-0">📜</span>
+              <div>
+                <div id="metric-spotlight-title" class="font-editorial font-bold text-sm sm:text-base text-[#11161d]">
+                  Act 868 — A Rulebook Built by Media &amp; Citizens Together
+                </div>
+                <div id="metric-spotlight-desc" class="text-xs sm:text-sm text-[var(--ink-secondary)] mt-0.5">
+                  Instead of one minister flipping a switch behind closed doors, Act 868 creates a shared council with clear ethics and open accountability.
+                </div>
+              </div>
+            </div>
+            <div id="scoop-slop-badge" class="shrink-0 self-start sm:self-center px-3 py-1.5 rounded-full bg-[#e0f2fe] border border-[#0d47a1] font-mono-tech text-[11px] font-bold text-[#0d47a1] radar-sweep ambient-anim">
+              SIGNAL: VERIFIED SCOOP &gt; LOUD SLOP
+            </div>
+          </div>
+
+          <!-- Out-of-the-Box Visual: Rotating Truth-Kaleidoscope + Zig-Zag Lightning Strip -->
+          <div class="mt-6 pt-5 border-t-2 border-dashed border-[#11161d]/25 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+            <!-- Left: Rotating Truth-vs-Rumor Kaleidoscope Ring -->
+            <div class="lg:col-span-5 flex flex-col items-center justify-center">
+              <div class="relative w-44 h-44 sm:w-48 sm:h-48 flex items-center justify-center">
+                <svg viewBox="0 0 200 200" class="w-full h-full overflow-visible" aria-label="Rotating Truth Kaleidoscope">
+                  <!-- Outer spinning dashed ring -->
+                  <circle cx="100" cy="100" r="88" fill="none" stroke="#11161d" stroke-width="2.5" stroke-dasharray="8 8" class="wheel-spin-slow" />
+                  <!-- Inner counter-spinning starburst polygon -->
+                  <polygon
+                    points="100,20 122,74 180,74 133,108 151,164 100,130 49,164 67,108 20,74 78,74"
+                    fill="#fde047"
+                    stroke="#11161d"
+                    stroke-width="2.5"
+                    class="counter-spin"
+                  />
+                  <!-- Orbiting mini-badges -->
+                  <g class="orbit-drift">
+                    <circle cx="168" cy="40" r="13" fill="#38bdf8" stroke="#11161d" stroke-width="2" />
+                    <text x="168" y="44" text-anchor="middle" font-size="12" font-weight="bold" fill="#11161d">✓</text>
+                  </g>
+                  <g class="orbit-drift" style="animation-delay: -4.5s;">
+                    <circle cx="34" cy="158" r="13" fill="#fb7185" stroke="#11161d" stroke-width="2" />
+                    <text x="34" y="162" text-anchor="middle" font-size="11" font-weight="bold" fill="#11161d">?</text>
+                  </g>
+                </svg>
+                <!-- Center non-box stamp -->
+                <div class="absolute inset-0 flex flex-col items-center justify-center pointer-events-none text-center px-4">
+                  <span class="font-mono-tech text-[10px] uppercase tracking-widest font-bold text-[#11161d]">ACT 868</span>
+                  <span class="font-editorial text-sm sm:text-base font-extrabold leading-tight text-[#11161d]">CHECK<br/>BEFORE<br/>CHIRP</span>
+                </div>
+              </div>
+              <span class="mt-1 font-mono-tech text-[11px] font-bold text-[var(--ink-muted)]">
+                ↻ KALEIDOSCOPE OF ACCOUNTABILITY
+              </span>
+            </div>
+
+            <!-- Right: Zig-Zag Comic Ribbon & Floating Pill Tags (Zero Box Grids!) -->
+            <div class="lg:col-span-7 space-y-3">
+              <div class="flex items-center justify-between flex-wrap gap-2">
+                <span class="font-mono-tech text-xs uppercase tracking-widest font-bold text-[#11161d]">
+                  ⚡ ZIG-ZAG NEWSROOM SUPERPOWERS
+                </span>
+                <span class="px-2.5 py-0.5 rounded-full bg-[#dcfce7] border border-[#15803d] font-mono-tech text-[11px] font-bold text-[#15803d]">
+                  SELF-REGULATION ENGINE
+                </span>
+              </div>
+
+              <!-- Animated Zig-Zag SVG Line -->
+              <svg viewBox="0 0 600 68" class="w-full h-14 overflow-visible" aria-label="Zig-zag newsroom path">
+                <polyline
+                  points="10,50 110,14 210,52 310,12 410,54 510,16 590,44"
+                  fill="none"
+                  stroke="#11161d"
+                  stroke-width="6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <polyline
+                  points="10,50 110,14 210,52 310,12 410,54 510,16 590,44"
+                  fill="none"
+                  stroke="#f4c44e"
+                  stroke-width="3"
+                  stroke-dasharray="10 10"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="flow-dash"
+                />
+              </svg>
+
+              <!-- Playful Pill Stream (Organic Pills instead of Rigid Cards) -->
+              <div class="flex flex-wrap gap-2.5">
+                <span class="kid-hop ambient-anim inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-[#fff1f2] border-2 border-[#11161d] text-xs font-bold text-[#9f1239] shadow-[2px_2px_0px_#11161d]">
+                  <span>🎤</span> Reporters Keep Editorial Voice
+                </span>
+                <span class="kid-hop ambient-anim inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-[#eff6ff] border-2 border-[#11161d] text-xs font-bold text-[#1e40af] shadow-[2px_2px_0px_#11161d]" style="animation-delay: 0.4s;">
+                  <span>🛡️</span> Citizens Get Real Voice
+                </span>
+                <span class="kid-hop ambient-anim inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-[#fefce8] border-2 border-[#11161d] text-xs font-bold text-[#854d0e] shadow-[2px_2px_0px_#11161d]" style="animation-delay: 0.8s;">
+                  <span>🤝</span> Fixes Happen via Dialogue
+                </span>
+                <span class="kid-hop ambient-anim inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-[#ecfdf5] border-2 border-[#11161d] text-xs font-bold text-[#065f46] shadow-[2px_2px_0px_#11161d]" style="animation-delay: 1.2s;">
+                  <span>🌱</span> Trust Grows Over Time
+                </span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- =====================================================================
